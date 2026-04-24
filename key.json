@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "imagebasedcattlerecognition",
+  "private_key_id": "c7254da52b2a48fa618481d7ef5f366971db373f",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQD6wfJTRjaMXDpg\nPPx2G9p+cQ3zLf6H+UZDxfgfk3BdwG+rkYs4Fal6GZpald1i2AMsgem6/RPEw1CF\nB0T42d24w1yA6bwF2HO2UkNik1ll4zrhsYvjeR2+2QryzkntMIqbSM1TL8jb69sX\nK/CNoDi358ecrAAwv4hshfKYruchNNxNKbxBMKmDXqWqWXowgG7WUqiEAELCg2UT\n52vMqJP9d0PwlK/vwcz/jFPJk8EgGQE19dZoM398y7cFP+KMkJ3lw8Jye/PGcUet\nScBuZqbscdlKrgMkJqCRuK11ggTpeNWgDN6ELAccDJvMJC2UySlUYQ/aPcOs0gJs\ngwaF9K2RAgMBAAECggEAKJhS5G/av1zj93YQEgfe1rbzQPHqgbVVjn3DdksudwMD\nIRWqIe2B1xpDfpRB97FMTD2I6wRzGZjcFXkwjY/pwPJhrJ4KWjDpRLQrJA+COsgv\nXV/aq3wNWHr3Nok2dx9zZQHDecrj29SiTq1Gn4r3e7BahK7kxf+P9K+3r0erc9iy\noslX6vZBu0h/+7vl5NuzFzh6OUVlDjyBtuuhSL3iWhRPiic4QmCT5nFmh5yE7jmx\nfpZZR9hkkYThgERrZysfqgZUnOk/ckcJ89rh52F6j1kk3og0dzMcN21eqAjUTQbo\ncCT7c39uzi6TSqPR7C74McN33yRzXyS8+qF11M1ZhQKBgQD/XxM9eZJjw/5sYxQp\nxh9aLo5bLA/BVYR12FVfdSjqSE0uaI8K6u8t8S0Btjh1Z6FnDpjvLOI89fvxud5L\nbmg2DZpXpkcYNTMNguMXl9zjEdrxsT4NG6HfRwrf02mfYoT/2s7kFrEWpR9pM4bZ\nYxx7fe4xEkUWa0oShpnxbroIPQKBgQD7X/bI/g+BBmAK2VroARdWoygU9fANIlPy\ngor93JIZ3vzW/xv4yqDNAkO3zViLSbOApJU0cGP0qMMRADjZ0EaO/VzHJpJusqTG\nXkgkeTLrzBI0EK4J0jcJ0mOUycTzhz/BymVAYieSvVx65hbbnEvJdywju3695w00\nCOkjOU575QKBgFTfL1DOF8YKfINfRnM/wmnBcVSBx1a06koUNQN9t7RthSE4ZNn3\nDLjTH+civY7fezf6FP/ghexGwI4s/OFK912HldUtkRFNlQMXjgvoT+QzqfWLt5i5\np0nCna2X4NG094jlGr+Zfw+Mn2ziUB3tn6i3SLOMY+O4kqyniYBBEZjtAoGAaULH\nAWU5ssqrnv9jTLFgR3wsxZIywh00z+EQOLuLRmAUuia7XNPkv9QJ7UaEpFbpXp4M\niJfjk0iz3kOcisDnOusnVZF2Ufpme1ZxmSxTQWAD4190sVIgj/FUl7Jh0aQ583lA\nKtSvQ4gd2KzOt4lcRvGrPw89RGIjKj3s+j39+m0CgYAk8c3WYt3gJgwPL0zzyA6X\n9pUUnEX8zDFBkFxVEM6n3a8WE9vFxtnox2rNTYNbt3xfkIwH8IQ+pKuNHKCW0Crw\nL4RvNLV4xTNFvMjZR4aJg9NQEW2rv5YjBkYVfBh2+S6PZ0hkV1TqStymuAUoWqUy\np2VLrG33YLY24pcl1s8VXw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@imagebasedcattlerecognition.iam.gserviceaccount.com",
+  "client_id": "116721218834468380608",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40imagebasedcattlerecognition.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
